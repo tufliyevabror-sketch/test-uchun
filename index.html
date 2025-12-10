@@ -1,0 +1,260 @@
+<!-- <html>
+    <head>
+        
+        <a href="mailto:tufliyevabror@gmail.com">Send Email</a>
+        <br>
+        <br>
+        <a href="tel:+998942371056">Call Phone</a>
+        <br>
+        <br>
+        <a href="https://Abror_okenuz">Visit Website</a>
+        <br>
+        <br>
+        <a href="https://www.youtube.com/watch?v=K2gLib34e24&pp=0gcJCSUKAYcqIYg3bWluIGJhanJnYW4gbWFu">Watch Video</a>
+        <br>
+        <br>
+        <a href="cs2.photo.jpg">photo</a>
+        <br>
+        <br>
+        <a href="https://Abror_okenuz">telegram</a>
+        <br>
+        <br>
+        <a href="mailto:abrortufliyev1gmail.com">email adres</a>
+        <br>
+        <br>
+        <a href="beatiful.photo.jpg">beatiful</a>
+        <a href="https://ABROR_OKENUZ">telegram</a>
+        <br>
+        <br>
+        <a href="https://www.instagram.com/abror_okenuz/">instagram</a>
+        <br>
+        <br>
+        <a href="https://www.facebook.com/abror.tufliyev.7">facebook</a>
+        <br>
+        <br>
+        <a href="youtube.video.mp4">video</a>
+        <br>
+        <br>
+        <a href="https://www.youtube.com/watch?v=K2gLib34e24&pp=0gcJCSUKAYcqIYg3bWluIGJhanJnYW4gbWFu">youtube</a>
+        <br>
+        <br>
+        <a href="https://www.google.com/maps/place/Tashkent+City+Mall/@41.3110813,69.2797373,15z/data=!4m5!3m4!1s0x0:0x8d5cbf2f77712b6!8m2!3d41.3110813!4d69.2797373">location</a>
+        <br>
+        <br>
+        <a href="https://www.google.com/maps/place/Tashkent+sergeli+xonobod/@41.3110813,69.2797373,15z/data=!4m5!3m4!1s0x0:0x8d5cbf2f77712b6!8m2!3d41.3110813!4d69.2797373">maps</a>
+        <br>
+        <br>
+        <a href="https://abror-okenuz.github.io/cv/">cv</a>
+        <br>
+        <br>
+        <a href="https://t.me/abror_okenuz">Telegramimga o‘tish</a>
+
+        <br>
+        <br>
+    </head>
+</html> -->
+<html>
+  # Creating a contact HTML page using the user's provided info. content =
+  """<!DOCTYPE html>
+  <html lang="uz">
+    <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>mim — Contact</title>
+      <style>
+        :root {
+          --anim-duration: 0.5s;
+        }
+        /* Background animation: black <-> white every 0.5s, smooth blend */
+        @keyframes bw-swap {
+          0% {
+            background: linear-gradient(135deg, #000 0%, #fff 100%);
+            color: #fff;
+          }
+          50% {
+            background: linear-gradient(135deg, #333 0%, #ccc 100%);
+            color: #fff;
+          }
+          100% {
+            background: linear-gradient(135deg, #fff 0%, #000 100%);
+            color: #000;
+          }
+        }
+
+        html,
+        body {
+          height: 100%;
+          margin: 0;
+        }
+
+        body {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+          animation: bw-swap calc(var(--anim-duration) * 2) linear infinite;
+          transition: color 0.2s ease;
+        }
+
+        .card {
+          width: 92%;
+          max-width: 760px;
+          background: rgba(255, 255, 255, 0.06);
+          backdrop-filter: blur(6px);
+          border-radius: 12px;
+          padding: 22px;
+          box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+          border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        h1 {
+          margin: 0 0 6px 0;
+          font-size: 28px;
+          letter-spacing: 0.6px;
+        }
+        .subtitle {
+          margin: 0 0 14px 0;
+          color: rgba(0, 0, 0, 0.6);
+          font-size: 15px;
+        }
+
+        .info {
+          display: flex;
+          gap: 18px;
+          flex-wrap: wrap;
+          margin-top: 12px;
+        }
+        .info .box {
+          flex: 1 1 220px;
+          min-width: 180px;
+          background: rgba(255, 255, 255, 0.04);
+          padding: 12px;
+          border-radius: 10px;
+          border: 1px solid rgba(0, 0, 0, 0.06);
+        }
+        .info .box h3 {
+          margin: 0 0 6px 0;
+          font-size: 14px;
+        }
+        .info .box p {
+          margin: 0;
+          font-size: 15px;
+          word-break: break-word;
+        }
+
+        .contact-links {
+          margin-top: 16px;
+          display: flex;
+          gap: 10px;
+          flex-wrap: wrap;
+        }
+        .btn {
+          display: inline-block;
+          text-decoration: none;
+          padding: 10px 14px;
+          border-radius: 8px;
+          font-weight: 600;
+          border: 1px solid rgb(0, 0, 0);
+          background: rgb(0, 0, 0);
+          transition: transform 0.12s ease;
+        }
+        .btn:active {
+          transform: translateY(1px);
+        }
+
+        footer {
+          text-align: center;
+          margin-top: 18px;
+          font-size: 13px;
+          opacity: 0.85;
+        }
+
+        /* Make sure text color is readable on both extremes */
+        @media (prefers-color-scheme: dark) {
+          .subtitle {
+            color: rgba(0, 0, 0, 0.75);
+          }
+          .info .box {
+            background: rgb(5, 5, 5);
+          }
+        }
+
+        /* Responsive */
+        @media (max-width: 520px) {
+          h1 {
+            font-size: 22px;
+          }
+          .card {
+            padding: 14px;
+          }
+        }
+      </style>
+    </head>
+    <body>
+      <div class="card" role="main" aria-label="mim contact card">
+        <h1>ABROR_OKENUZ</h1>
+        <p class="subtitle">Kontakt sahifa · Yosh: 15 · Toshkent</p>
+
+        <div class="info" aria-live="polite">
+          <div class="box">
+            <h3>Telegram</h3>
+            <p>
+              <a
+                class="btn"
+                href="https://t.me/abror_okenuz"
+                target="_blank"
+                rel="noopener noreferrer"
+                >@abror_okenuz</a
+              >
+            </p>
+          </div>
+
+          <div class="box">
+            <h3>Telefon</h3>
+            <p><a class="btn" href="tel:+998942371056">+998 94 237 1056</a></p>
+          </div>
+
+          <div class="box">
+            <h3>Manzil</h3>
+            <p>Toshkent shahri</p>
+          </div>
+
+          <div class="box">
+            <h3>Nima bilan shug'ullanasan</h3>
+            <p>IT sohasida faoliyat — dasturlash va web-ishlar.</p>
+          </div>
+        </div>
+
+        <div style="margin-top: 16px">
+          <h3>Men haqimda</h3>
+          <p>Men Toshkent shaharda yashayman.</p>
+        </div>
+
+        <div class="contact-links">
+          <a
+            class="btn"
+            href="https://t.me/abror_okenuz"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Telegramga yozish</a
+          >
+          <a class="btn" href="mailto:example@example.com"
+            >Elektron pochta (namuna)</a
+          >
+        </div>
+
+        <footer>
+          © <span id="year"></span> mim · Aloqa uchun yuqoridagi tugmalardan
+          foydalaning.
+        </footer>
+      </div>
+
+      <script>
+        // Show current year
+        document.getElementById("year").textContent = new Date().getFullYear();
+      </script>
+    </body>
+  </html>
+  """ path = "/mnt/data/index_mim_contact.html" with open(path, "w",
+  encoding="utf-8") as f: f.write(content) path
+</html>
